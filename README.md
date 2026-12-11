@@ -1,0 +1,2 @@
+# experiments
+self-hosting everything.
